@@ -1,0 +1,9 @@
+README.md
+pdf_watermark.py
+setup.py
+pdf_watermark.egg-info/PKG-INFO
+pdf_watermark.egg-info/SOURCES.txt
+pdf_watermark.egg-info/dependency_links.txt
+pdf_watermark.egg-info/entry_points.txt
+pdf_watermark.egg-info/requires.txt
+pdf_watermark.egg-info/top_level.txt

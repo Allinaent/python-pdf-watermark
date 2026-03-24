@@ -1,0 +1,9 @@
+Metadata-Version: 2.1
+Name: pdf-watermark
+Version: 1.0.0
+Summary: PDF水印工具 - 为PDF文件添加文字水印
+Author: PDF Watermark Tool
+Requires-Python: >=3.8
+Requires-Dist: pypdf>=4.0.0
+Requires-Dist: click>=8.0.0
+Requires-Dist: reportlab>=4.0.0
